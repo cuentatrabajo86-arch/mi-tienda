@@ -2,7 +2,7 @@
    Estrategia: STALE-WHILE-REVALIDATE.
    Sirve al instante desde caché (POS nunca espera la red)
    y actualiza el código en segundo plano desde GitHub Pages. */
-const CACHE = 'mi-tienda-v52';
+const CACHE = 'mi-tienda-v53';
 
 self.addEventListener('install', () => self.skipWaiting());
 
